@@ -7,9 +7,11 @@ matplotlib
 seaborn
 
 openai
-transfomers
+transformers
 sentence-transformers
 langchain
 langchain-openai
 langchain-community
 
+
+nltk==3.9.2
