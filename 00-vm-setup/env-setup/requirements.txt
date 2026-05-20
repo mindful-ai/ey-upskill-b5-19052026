@@ -6,6 +6,9 @@ numpy
 matplotlib
 seaborn
 
+scikit-learn
+tensorflow
+torch
 openai
 transformers
 sentence-transformers
@@ -15,3 +18,5 @@ langchain-community
 
 
 nltk==3.9.2
+
+
