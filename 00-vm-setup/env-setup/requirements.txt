@@ -18,5 +18,12 @@ langchain-community
 
 
 nltk==3.9.2
+crewai
 
+fastapi
+uvicorn
 
+chromadb
+faiss-cpu
+
+fastmcp==3.3.1
